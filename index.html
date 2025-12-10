@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Worthify — Value Finder</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">
+        <h1>Worthify</h1>
+        <p class="tag">Real estimated prices — fast</p>
+      </div>
+
+      <nav class="top-nav">
+        <button class="nav-btn active" data-target="home">Home</button>
+        <button class="nav-btn" data-target="search">Search</button>
+        <button class="nav-btn" data-target="categories">Categories</button>
+        <button class="nav-btn" data-target="about">About</button>
+        <button class="nav-btn" data-target="contact">Contact</button>
+      </nav>
+    </header>
+
+    <main class="container">
+      <!-- HOME -->
+      <section id="home" class="panel visible">
+        <div class="hero card">
+          <h2>Find real world prices</h2>
+          <p>
+            Choose a category, or type an item in the search to get an estimated
+            resale price range.
+          </p>
+
+          <div class="quick-actions">
+            <!-- 11 category quick buttons -->
+            <button class="cat-btn" data-cat="Phones">Phones</button>
+            <button class="cat-btn" data-cat="Consoles">Consoles</button>
+            <button class="cat-btn" data-cat="Laptops">Laptops</button>
+            <button class="cat-btn" data-cat="Headphones">Headphones</button>
+            <button class="cat-btn" data-cat="GPUs">GPUs</button>
+            <button class="cat-btn" data-cat="Cameras">Cameras</button>
+            <button class="cat-btn" data-cat="Smartwatches">
+              Smartwatches
+            </button>
+            <button class="cat-btn" data-cat="Shoes">Shoes</button>
+            <button class="cat-btn" data-cat="Fashion">Fashion</button>
+            <button class="cat-btn" data-cat="Bikes">Bikes</button>
+            <button class="cat-btn" data-cat="Appliances">Appliances</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEARCH -->
+      <section id="search" class="panel">
+        <div class="card">
+          <h2>Search an item</h2>
+          <div class="row">
+            <input
+              id="searchInput"
+              placeholder="Type item e.g. iPhone 11, PS5, AirPods Pro"
+            />
+            <button id="searchBtn">Search</button>
+          </div>
+
+          <div id="resultArea" class="result-area">
+            <div id="resultTitle" class="result-title">No result yet</div>
+            <div id="resultPrice" class="result-price"></div>
+            <div id="resultNotes" class="result-notes"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CATEGORIES -->
+      <section id="categories" class="panel">
+        <div class="card">
+          <h2>Categories</h2>
+          <div class="category-list" id="categoryList"></div>
+          <div id="itemsList" class="items-list"></div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="panel">
+        <div class="card">
+          <h2>About Worthify</h2>
+          <p>
+            Worthify shows estimated resale values from a built-in price
+            database. This demo uses local data you can edit. Later we can plug
+            live APIs (eBay, etc.) for real-time prices.
+          </p>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="panel">
+        <div class="card">
+          <h2>Contact</h2>
+          <p>
+            Want help building or deploying Worthify? Email:
+            <strong>your@email.com</strong> (replace with yours)
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <small>Worthify — demo • edit prices in <code>script.js</code></small>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
